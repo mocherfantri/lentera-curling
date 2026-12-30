@@ -1,0 +1,11 @@
+html, body {
+  margin: 0; padding: 0; height: 100%;
+  background: #140f2c;
+  display: flex; align-items: center; justify-content: center;
+}
+#game {
+  width: min(100vw, calc(100vh * 16 / 9));
+  height: auto; display: block;
+  box-shadow: 0 18px 60px rgba(0, 0, 0, .55);
+  cursor: crosshair; user-select: none; -webkit-user-select: none;
+}
